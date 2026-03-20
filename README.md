@@ -82,7 +82,7 @@ EventGenie/
 ### 1. Clone & Install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/triptikashyap19/EventGenie.git
 cd EventGenie
 npm install
 ```
